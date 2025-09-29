@@ -1,0 +1,283 @@
+
+.booking-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.info-card {
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.info-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.info-card--special {
+  background: var(--gradient-warm);
+  color: var(--dark-charcoal);
+}
+
+.info-card__header {
+  padding: var(--space-lg);
+  border-bottom: 1px solid var(--light-gray);
+  background: rgba(44, 95, 45, 0.05);
+}
+
+.info-card--special .info-card__header {
+  background: rgba(0, 0, 0, 0.1);
+  border-bottom-color: rgba(0, 0, 0, 0.1);
+}
+
+.info-card__title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--primary-green);
+  margin: 0;
+}
+
+.info-card--special .info-card__title {
+  color: var(--dark-charcoal);
+}
+
+.info-card__icon {
+  font-size: var(--text-xl);
+}
+
+.info-card__content {
+  padding: var(--space-lg);
+}
+
+.schedule-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--light-gray);
+}
+
+.schedule-item:last-child {
+  border-bottom: none;
+}
+
+.schedule-day {
+  font-weight: 500;
+  color: var(--dark-charcoal);
+}
+
+.schedule-hours {
+  font-weight: 600;
+  color: var(--primary-green);
+  font-size: var(--text-lg);
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+}
+
+.contact-item:last-child {
+  margin-bottom: 0;
+}
+
+.contact-label {
+  font-weight: 600;
+  color: var(--medium-gray);
+  font-size: var(--text-sm);
+}
+
+.contact-value {
+  color: var(--dark-charcoal);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color var(--transition-normal);
+}
+
+.contact-value:hover {
+  color: var(--primary-green);
+}
+
+.policy-item {
+  margin-bottom: var(--space-lg);
+}
+
+.policy-item:last-child {
+  margin-bottom: 0;
+}
+
+.policy-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.policy-icon {
+  font-size: var(--text-lg);
+}
+
+.policy-title {
+  font-weight: 600;
+  color: var(--primary-green);
+}
+
+.policy-description {
+  color: var(--medium-gray);
+  line-height: 1.5;
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+.feature-item {
+  display: flex;
+  gap: var(--space-md);
+  align-items: flex-start;
+  margin-bottom: var(--space-lg);
+}
+
+.feature-item:last-child {
+  margin-bottom: 0;
+}
+
+.feature-icon {
+  font-size: var(--text-2xl);
+  flex-shrink: 0;
+}
+
+.feature-content {
+  flex: 1;
+}
+
+.feature-title {
+  font-weight: 600;
+  color: var(--primary-green);
+  margin-bottom: var(--space-xs);
+  font-size: var(--text-base);
+}
+
+.feature-description {
+  color: var(--medium-gray);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.special-offer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  padding: var(--space-lg);
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-lg);
+}
+
+.offer-badge {
+  background: var(--white);
+  color: var(--warm-terracotta);
+  font-size: var(--text-2xl);
+  font-weight: 900;
+  padding: var(--space-md);
+  border-radius: var(--radius-full);
+  min-width: 60px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  animation: pulse 2s infinite;
+}
+
+.offer-content h4 {
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+  color: var(--dark-charcoal);
+  font-size: var(--text-lg);
+}
+
+.offer-content p {
+  margin: 0;
+  font-size: var(--text-base);
+  color: var(--dark-charcoal);
+  opacity: 0.9;
+}
+
+.offer-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-weight: 500;
+  color: var(--dark-charcoal);
+  padding: var(--space-sm);
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+}
+
+.info-card {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.info-card:nth-child(1) { animation-delay: 0.1s; }
+.info-card:nth-child(2) { animation-delay: 0.2s; }
+.info-card:nth-child(3) { animation-delay: 0.3s; }
+.info-card:nth-child(4) { animation-delay: 0.4s; }
+.info-card:nth-child(5) { animation-delay: 0.5s; }
+
+@media (max-width: 768px) {
+  .booking-info {
+    gap: var(--space-md);
+  }
+  
+  .info-card__header,
+  .info-card__content {
+    padding: var(--space-md);
+  }
+  
+  .special-offer {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-md);
+  }
+  
+  .offer-badge {
+    min-width: 50px;
+    font-size: var(--text-xl);
+    padding: var(--space-sm);
+  }
+  
+  .feature-item {
+    gap: var(--space-sm);
+  }
+  
+  .feature-icon {
+    font-size: var(--text-xl);
+  }
+}
+
+@media (max-width: 480px) {
+  .info-card__title {
+    font-size: var(--text-base);
+  }
+  
+  .schedule-hours {
+    font-size: var(--text-base);
+  }
+  
+  .contact-value {
+    font-size: var(--text-sm);
+  }
+}

@@ -1,0 +1,114 @@
+
+.booking-page {
+  background: var(--creamy-white);
+  min-height: 100vh;
+}
+
+.booking-hero {
+  background: var(--gradient-primary);
+  padding: var(--space-4xl) 0 var(--space-3xl);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.booking-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23dots)"/></svg>') repeat;
+  animation: float 15s ease-in-out infinite;
+}
+
+.booking-hero__content {
+  position: relative;
+  z-index: 1;
+  color: var(--white);
+}
+
+.booking-hero .heading-primary {
+  margin-bottom: var(--space-lg);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.booking-hero__subtitle {
+  font-size: var(--text-xl);
+  opacity: 0.95;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.booking-content {
+  padding-top: var(--space-3xl);
+  padding-bottom: var(--space-5xl);
+}
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: var(--space-4xl);
+  align-items: start;
+}
+
+.booking-form-section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.booking-info-section {
+  animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+.booking-form-header {
+  padding: var(--space-2xl) var(--space-2xl) var(--space-lg);
+  border-bottom: 1px solid var(--light-gray);
+  text-align: center;
+}
+
+.booking-form-header h2 {
+  margin-bottom: var(--space-sm);
+  color: var(--primary-green);
+}
+
+.booking-form-header p {
+  color: var(--medium-gray);
+  font-size: var(--text-base);
+}
+
+@media (max-width: 1024px) {
+  .booking-layout {
+    grid-template-columns: 1fr 350px;
+    gap: var(--space-2xl);
+  }
+}
+
+@media (max-width: 768px) {
+  .booking-hero {
+    padding: var(--space-2xl) 0;
+  }
+  
+  .booking-hero .heading-primary {
+    font-size: var(--text-4xl);
+  }
+  
+  .booking-hero__subtitle {
+    font-size: var(--text-lg);
+  }
+  
+  .booking-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+  
+  .booking-info-section {
+    order: -1;
+  }
+  
+  .booking-content {
+    padding-top: var(--space-2xl);
+    padding-bottom: var(--space-3xl);
+  }
+}
